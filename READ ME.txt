@@ -1,0 +1,7 @@
+To launch from the new location:
+
+powershell
+
+
+cd "C:\Users\sahil.DESKTOP-SBVJK4S\OneDrive - Indian Institute of Science\Projects\BEAM DEFLECTION CALCULATOR\App"
+python -m streamlit run app.py
