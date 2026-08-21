@@ -1,3 +1,6 @@
+This is a project created for my connivence and just to check the capacity and capability of Gemini's Antigravity.
+This Project was completely made using AI (Except me discussing with it how to make it and what i need in the software ))specifically Antigravity after various trials and prompting to converge to this project
+
 # 🔩 Beam Deflection Calculator
 
 [![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)](https://python.org)
